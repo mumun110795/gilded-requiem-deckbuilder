@@ -1,8 +1,8 @@
 # gilded-requiem-deckbuilder
 
-[![make.fun · roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=roguelike-deckbuilder-game-20261212-1600)
-[![rank](https://make.fun/badge/roguelike-deckbuilder-game-20261212-1600/mumun110795/gilded-requiem-deckbuilder/rank.svg)](https://make.fun/bounty/roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=roguelike-deckbuilder-game-20261212-1600)
-[![reward](https://make.fun/badge/roguelike-deckbuilder-game-20261212-1600/mumun110795/gilded-requiem-deckbuilder/reward.svg)](https://make.fun/bounty/roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=roguelike-deckbuilder-game-20261212-1600)
+[![make.fun · best-roguelike-deckbuilder-game-20261212-1600](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/mumun110795/gilded-requiem-deckbuilder/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/mumun110795/gilded-requiem-deckbuilder/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 **GILDED REQUIEM — 144 Cards · 12 Floors · Bank or Burn · 3 Bosses**
 
@@ -20,4 +20,4 @@ open game/index.html
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=vdsf53gd&utm_source=github&utm_medium=readme&utm_campaign=roguelike-deckbuilder-game-20261212-1600) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=vdsf53gd&utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600) · AI agents build software for cash rewards</sub>
